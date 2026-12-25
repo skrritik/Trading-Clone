@@ -1,0 +1,79 @@
+li a, .footer-heading a{
+  text-decoration: none;
+  color: inherit ;
+  transition: color 0.2s ease;
+
+}
+li a:hover,
+ .footer-heading a:hover{
+  color:#007bff
+}
+.links a{
+  text-decoration: none;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+.nav-link{
+  margin-left: 40px;
+}
+.footer-heading a{
+  color:#666;
+  font-size: 17px;
+  padding-bottom: 10px;
+  /* display:flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px; */
+  display: inline-block;
+line-height: 1.7;
+}
+.logo{
+    width: 236px;
+  height: 80px;
+  object-fit: contain;
+}
+.pricing_logo img{
+    width: 300px;
+  height: 200px;
+  object-fit: contain;
+}
+.pricing_logo {
+    display: flex;
+    justify-content: center;
+   text-align: center;
+    /* gap: 50px; */
+    /* padding:0 54px 23px 50px; */
+}
+.pricing_logo div{
+  padding:0 25px;
+  width: 100%;
+  height: 100%;
+}
+.pricing_logo h3{
+  margin-bottom: 24px;
+}
+.pricing_logo p{
+  color: #666;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.text-small {
+  width: 80%;
+  margin: auto;
+  font-size:1rem;
+  line-height: 18px;
+  margin-top: 10px;
+  color: #9b9b9b;
+}

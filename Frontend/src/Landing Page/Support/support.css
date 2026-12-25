@@ -1,0 +1,35 @@
+.support{
+    background-color: #f6f6f6;
+    padding:30px 10px;
+margin-bottom: 66px;
+    
+
+}
+
+.hero_support{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 0 45px 20px 45px;
+
+}
+.hero_support button{
+    background-color:  #387ed1;
+    color: white;
+    border-radius: 4px;
+    line-height: 2.5rem;
+    width:120px;
+    font-size: large;
+    font-weight: 600;
+    border:none;
+    cursor: pointer;
+
+}
+
+
+
+.placeholder-muted::placeholder {
+  color: #a0a0a0;
+  opacity: 1;
+  font-size: large;
+}

@@ -1,0 +1,13 @@
+.accordion-button{
+    font-size: 25px;
+    font-weight: 500;
+}
+.accordion{
+    margin-bottom: 50px;
+}
+.accordion-body ul a {
+    text-decoration: none;
+display: block;
+margin-bottom: 20px;    
+    font-size: 20px;
+}
