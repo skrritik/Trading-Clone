@@ -2,11 +2,12 @@
 import axios from "axios";
 import {useState, useEffect} from "react"
 
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
 
 export default function Positions() {
   let [allPosition,setAllPosition]=useState([]);
   useEffect(()=>{
-    axios.get("http://localhost:3000/allpositions").then((res)=>{
+    axios.get(`${API_URL}/allpositions`).then((res)=>{
       console.log(res.data);
       setAllPosition(res.data);
     })

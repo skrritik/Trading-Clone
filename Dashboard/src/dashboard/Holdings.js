@@ -1,15 +1,30 @@
 // import {holdings} from '../data/data.js';
 import {useState,useEffect} from "react";
 import axios from "axios";
+import { VerticalCharts } from './VerticalCharts.js';
+
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
 
 export default function Holdings(){
   let [allHoldings, setAllHoldings]=useState([]);
   useEffect(()=>{
-axios.get("http://localhost:3000/allholdings").then((res)=>{
+axios.get(`${API_URL}/allholdings`).then((res)=>{
   console.log(res.data);
   setAllHoldings(res.data)
 })
   },[])
+
+  const labels= allHoldings.map((subArray)=> subArray["name"]);
+
+  const data ={
+    labels, datasets:[
+      {
+        label:"stock Price",
+        data: allHoldings.map((stock)=> stock.price),
+        backgroundColor: "rgba(255, 99, 132, 0.5)"
+      }
+    ] 
+  }
     return(
         <>
        <h3 className="title">Holdings ({allHoldings.length}) </h3>
@@ -72,6 +87,7 @@ axios.get("http://localhost:3000/allholdings").then((res)=>{
           <p>P&L</p>
         </div>
       </div>
+      <VerticalCharts data={data}/>
           </>
     )
-}
+}  

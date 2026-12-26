@@ -4,6 +4,7 @@ import { useState,useContext } from "react";
 import axios from "axios";
 import "./BuyActionWindows.css";
 
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
 
 const SellActionWindow=({uid})=>{
     const [stockQuantity, setStockQuantity]= useState(1);
@@ -12,7 +13,7 @@ const SellActionWindow=({uid})=>{
 
     const handleSellClick = async ()=>{
 try{
-    const response = await axios.post("http://localhost:3000/newOrder", {
+    const response = await axios.post(`${API_URL}/newOrder`, {
            name:uid,
          qty: stockQuantity,
          price:stockPrice,
