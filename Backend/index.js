@@ -19,9 +19,10 @@ const url= process.env.MONGO_URL;
 const app= express();
 
 app.use(
-  cors({ origin: ["http://localhost:3000"],
+  cors({ origin: ["http://localhost:3001", "http://localhost:3002"],
     methods: ["GET", "POST", "PUT", "DELETE"],
-    credentials: true,})
+    credentials: true,
+    allowedHeaders: ["Content-Type"]})
   );
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
