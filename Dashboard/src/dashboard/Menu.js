@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 
 
-const Menu = () => {
+const Menu = ({ username = "USER" }) => {
 let [selectMenu,setSelectMenu]= useState(0);
 let [isProfileDropDownOpen, setIsProfileDropDownOpen] = useState(false);
 
@@ -53,8 +53,8 @@ let activemenuclass="menu selected";
         </ul>
         <hr />
         <div className="profile" onClick={handleProfileDropDownOpen}>
-          <div className="avatar">ZU</div>
-          <p className="username">USERID</p>
+          <div className="avatar">{username.slice(0, 2).toUpperCase()}</div>
+          <p className="username">{username}</p>
         </div>
       </div>
     </div>
