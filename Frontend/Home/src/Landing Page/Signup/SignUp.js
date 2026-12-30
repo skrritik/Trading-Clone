@@ -55,6 +55,7 @@ function SignUp() {
             navigate('/login');
         } catch (requestError) {
             setError('Could not connect to the server');
+            console.log(requestError);
         } finally {
             setLoading(false);
         }

@@ -13,7 +13,7 @@ const mongoose= require("mongoose");
 const bodyParser = require("body-parser");
 const cors = require("cors");
 
-const PORT= process.env.PORT || 5000;
+const PORT= process.env.PORT || 3000;
 const url= process.env.MONGO_URL;
 
 const app= express();

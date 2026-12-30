@@ -2,7 +2,7 @@
 import axios from "axios";
 import {useState, useEffect} from "react"
 
-const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:3000";
 
 export default function Positions() {
   let [allPosition,setAllPosition]=useState([]);
