@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 
 const API_URL = process.env.REACT_APP_API_URL || "https://trading-clone-9aet.onrender.com";
-const DASHBOARD_URL = process.env.REACT_APP_DASHBOARD_URL || "https://trading-clone-frontend.vercel.app";
+const DASHBOARD_URL = process.env.REACT_APP_DASHBOARD_URL || "https://dashboard-nine-weld-53.vercel.app";
 
 function Login() {
   const [email, setEmail] = useState("");
