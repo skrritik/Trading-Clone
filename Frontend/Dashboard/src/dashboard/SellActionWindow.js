@@ -4,7 +4,7 @@ import { useState,useContext } from "react";
 import axios from "axios";
 import "./BuyActionWindows.css";
 
-const API_URL = process.env.REACT_APP_API_URL || "http://localhost:3000";
+const API_URL = process.env.REACT_APP_API_URL || "https://trading-clone-9aet.onrender.com";
 
 const SellActionWindow=({uid})=>{
     const [stockQuantity, setStockQuantity]= useState(1);

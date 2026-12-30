@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "dashboard": {
+      "root": "Dashboard",
+      "framework": "create-react-app"
+    },
+    "home": {
+      "root": "Home",
+      "framework": "create-react-app"
+    }
+  },
+  "rewrites": []
+}

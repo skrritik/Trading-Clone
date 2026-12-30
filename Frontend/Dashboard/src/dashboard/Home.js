@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import Dashboard from "./Dashboard";
 import TopBar from "./TopBar";
 
-const API_URL = process.env.REACT_APP_API_URL || "http://localhost:3000";
+const API_URL = process.env.REACT_APP_API_URL || "https://trading-clone-9aet.onrender.com";
 const FRONTEND_URL = process.env.REACT_APP_FRONTEND_URL || "http://localhost:3001";
 
 function Home() {
