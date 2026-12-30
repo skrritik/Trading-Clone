@@ -19,7 +19,7 @@ const url= process.env.MONGO_URL;
 const app= express();
 
 app.use(
-  cors({ origin: ["http://localhost:3001", "http://localhost:3002"],
+  cors({ origin: ["http://localhost:3001", "http://localhost:3002", "https://trading-clone-frontend.vercel.app"],
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true,
     allowedHeaders: ["Content-Type"]})

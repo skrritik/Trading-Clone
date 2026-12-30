@@ -3,7 +3,7 @@ import Dashboard from "./Dashboard";
 import TopBar from "./TopBar";
 
 const API_URL = process.env.REACT_APP_API_URL || "https://trading-clone-9aet.onrender.com";
-const FRONTEND_URL = process.env.REACT_APP_FRONTEND_URL || "http://localhost:3001";
+const FRONTEND_URL = process.env.REACT_APP_FRONTEND_URL || "https://trading-clone-frontend.vercel.app";
 
 function Home() {
   const [loading, setLoading] = useState(true);
