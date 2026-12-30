@@ -1,7 +1,7 @@
 
 import React, { useState } from "react";
 
-const API_URL = process.env.REACT_APP_API_URL || "dashboard-git-main-skrritik.vercel.app" || "dashboard-r389t9c3q-skrritik.vercel.app";
+const API_URL = process.env.REACT_APP_API_URL || "https://trading-clone-9aet.onrender.com";
 const DASHBOARD_URL = process.env.REACT_APP_DASHBOARD_URL || "https://dashboard-nine-weld-53.vercel.app";
 
 function Login() {
